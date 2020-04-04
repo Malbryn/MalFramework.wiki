@@ -1,7 +1,7 @@
 ## Description
 In the new version of ACE, they changed the rank icons to faction specific ones. This piece of code restores the original rank icons.
 
-## Location
+## File
 `initPlayerLocal.sqf`
 
 ## Code
