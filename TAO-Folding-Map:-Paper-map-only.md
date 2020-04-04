@@ -1,5 +1,5 @@
 ## Description
-Restricts the player from using the tablet UI for the TAO Folding Map mod. Replaces it with a paper map because of muh'mersion.
+Restricts the player from using the tablet UI of the TAO Folding Map mod. Replaces it with a paper map.
 
 ## File
 `initPlayerLocal.sqf`
