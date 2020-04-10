@@ -4,6 +4,9 @@ This function is used to set up the player entity. Place this function into the 
 ## File
 `mission_framework\root\MF_Player\init_player\fn_initPlayer.sqf`
 
+## Function
+`[] call MF_fnc_initPlayer`
+
 ## Argument(s)
 ```
 _this select 0: OBJECT - The player unit
