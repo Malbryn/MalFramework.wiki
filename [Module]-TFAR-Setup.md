@@ -4,6 +4,9 @@ This function is used to set up the player's TFAR radios. Place this function in
 ## File
 `mission_framework\root\MF_Player\tfar_setup\fn_setRadios.sqf`
 
+## Function
+`[] call MF_fnc_setRadios`
+
 ## Argument(s)
 ```
 _this select 0: OBJECT - Player unit
