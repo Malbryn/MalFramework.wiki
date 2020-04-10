@@ -1,5 +1,5 @@
 ## Description
-To be able to use the Task and Extraction end conditions, the players' tasks have to added to the `MF_var_tasks` array so the the server can handle it. Use the `MF_fnc_registerTask` function to register a player task on the server.
+To be able to use the Task and Extraction end conditions, the players' tasks have to be added to the `MF_var_tasks` array so the the server can handle it. Use the `MF_fnc_registerTask` function to register a task on the server.
 
 ## File
 `mission_framework\root\MF_Mission\end_conditions\fn_registerTask.sqf`
