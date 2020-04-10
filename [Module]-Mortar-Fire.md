@@ -16,7 +16,7 @@ _this select 2: SCALAR - Safe distance from the player
 
 ## Example(s)
 Dropping 6 mortar shells inside the trigger called `mortarTrigger`, minimum distance from players is 50m:<br/>
-[mortarTrigger, 6, 50] spawn MF_fnc_mortarFire
+`[mortarTrigger, 6, 50] spawn MF_fnc_mortarFire`
 
 ## Note(s)
 * To change the shell type, modify line 30 in `fn_mortarFire.sqf`<br/>
