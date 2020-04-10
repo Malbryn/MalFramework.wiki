@@ -18,5 +18,4 @@ In the new version of ACE, they changed the rank icons to faction specific ones.
 ```
 
 ### Note(s)
-* Change the first parameter according to this:<br/>
-[Wiki](https://community.bistudio.com/wiki/faction)
+* Change the first parameter according to this: [Wiki](https://community.bistudio.com/wiki/faction)
