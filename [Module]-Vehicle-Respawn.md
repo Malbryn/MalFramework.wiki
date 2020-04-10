@@ -4,6 +4,9 @@ This function is used to set up respawns for vehicles. Place this function into 
 ## File
 `mission_framework\root\MF_Logistics\vehicle_respawn\fn_initVehicleRespawn.sqf`
 
+## Function
+`[] call MF_fnc_initVehicleRespawn`
+
 ## Argument(s)
 ```
 _this select 0: OBJECT - Vehicle to be monitored for respawn
