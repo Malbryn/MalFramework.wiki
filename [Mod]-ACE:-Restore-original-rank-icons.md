@@ -17,6 +17,6 @@ In the new version of ACE, they changed the rank icons to faction specific ones.
 ]] call ace_nametags_fnc_setFactionRankIcons;
 ```
 
-### Note
-Change the first parameter according to this:
-[BIKI](https://community.bistudio.com/wiki/faction)
+### Note(s)
+* Change the first parameter according to this:<br/>
+[Wiki](https://community.bistudio.com/wiki/faction)
