@@ -17,4 +17,4 @@ Register the task called `task1`:<br/>
 `["task1"] call MF_fnc_registerTask`
 
 ## Note(s)
-The unique task ID is not the variable name of the Create Task module. Use the Task ID field to set the ID.
+* The unique task ID is not the variable name of the Create Task module. Use the Task ID field to set the ID
