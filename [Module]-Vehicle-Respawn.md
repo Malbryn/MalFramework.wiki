@@ -19,5 +19,5 @@ _this select 6: BOOLEAN - Custom paintjob. Saves the current paint on the vehicl
 ```
 
 ## Example(s)
-30-second respawn delay, 3 respawns with custom inventory and custom paintjob:<br/>
+* 30-second respawn delay, 3 respawns with custom inventory and custom paintjob:<br/>
 `[this, 30, {}, 3, false, true, true] call MF_fnc_initVehicleRespawn`
