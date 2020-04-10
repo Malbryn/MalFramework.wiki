@@ -4,6 +4,9 @@ This function spawns a plane which does a fly-by and then despawns.
 ## File
 `mission_framework\root\MF_Effects\ambient_flyby\fn_doFlyby.sqf`
 
+## Function
+`[] spawn MF_fnc_doFlyby`
+
 ## Argument(s)
 ```
 _this select 0: STRING - Classname of the plane
