@@ -20,4 +20,4 @@ A-10 fly-by coming from the first array of coordinates to the second array of co
 `["B_Plane_CAS_01_dynamicLoadout_F", [7003.45, 4978.28, 100], [7161.55,2043.53,0], [4004.47,2028.71,0]] spawn MF_fnc_doFlyby`
 
 ## Note(s)
-Easiest way to call this function is by putting it in the `onActivation` field of a trigger.
+* Easiest way to call this function is by putting it in the `onActivation` field of a trigger.
