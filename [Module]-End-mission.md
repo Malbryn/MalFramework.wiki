@@ -21,4 +21,4 @@ Calling the `MissionFail` end screen on the server:<br/>
 `["MissionFail", false] call MF_fnc_endMission;`
 
 ## Note(s)
-Use the second method in triggers.
+* Use the second method in triggers.
