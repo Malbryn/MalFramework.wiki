@@ -24,6 +24,7 @@ Short range channel 6, frequency 160 & long range channel 2, frequency 68:<br/>
 
 
 ## Notes
+Default channel - frequency table:<br/>
 ```
 [Short range]                        [Long range]
 Channel 1  -  Freq. 110              Channel 1  -  Freq. 69
