@@ -21,7 +21,7 @@
 ### Configured
 * ACE
 * TFAR
-* ASR AI3 (currently commented out)
+* ASR AI3 (currently disabled)
 * DUI
 * LAxemann's Suppress
 * IFA3 Liberation
