@@ -1,4 +1,5 @@
 ![MalFramework Logo](https://i.imgur.com/Lq5Do49.png)
+[Latest release (v1.06)](https://github.com/Malbryn/MalFramework/releases)
 ## Introduction
 * [Home](https://github.com/Malbryn/MalFramework/wiki)
 * [Using the framework](https://github.com/Malbryn/MalFramework/wiki/Using-the-framework)
