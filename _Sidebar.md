@@ -1,7 +1,4 @@
 ![MalFramework Logo](https://i.imgur.com/Lq5Do49.png)
-<a href="https://github.com/Malbryn/MalFramework/releases/tag/v1.06">
-  <img src="https://img.shields.io/badge/version-1.07-brightgreen" alt="MalFramework Version">
-</a>
 ## Introduction
 * [Home](https://github.com/Malbryn/MalFramework/wiki)
 * [Using the framework](https://github.com/Malbryn/MalFramework/wiki/Using-the-framework)
