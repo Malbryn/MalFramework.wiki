@@ -2,5 +2,5 @@
 ## Introduction
 ## Modules
 ## Code snippets
-* [CBA Settings Presets](https://github.com/Malbryn/MalFramework/wiki/CBA-Settings-Presets)
+* [CBA settings presets](https://github.com/Malbryn/MalFramework/wiki/CBA-settings-presets)
 * [Restore original rank icons](https://github.com/Malbryn/MalFramework/wiki/Restore-original-rank-icons)
