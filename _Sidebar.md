@@ -1,6 +1,6 @@
 ![MalFramework Logo](https://i.imgur.com/Lq5Do49.png)
 ## Introduction
-* Home
+* [Home](https://github.com/Malbryn/MalFramework/wiki)
 * Using the framework
 ## Modules
 * Admin
