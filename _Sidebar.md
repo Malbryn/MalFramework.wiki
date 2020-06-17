@@ -2,4 +2,4 @@
 ## Introduction
 ## Modules
 ## Code snippets
-* [CBA settings presets](https://github.com/Malbryn/MalFramework/wiki/CBA-Settings-Presets)
+* [CBA Settings Presets](https://github.com/Malbryn/MalFramework/wiki/CBA-Settings-Presets)
