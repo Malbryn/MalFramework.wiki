@@ -1,7 +1,7 @@
 ![MalFramework Logo](https://i.imgur.com/Lq5Do49.png)
 ## Introduction
 * [Home](https://github.com/Malbryn/MalFramework/wiki)
-* Using the framework
+* [Using the framework](https://github.com/Malbryn/MalFramework/wiki/Using-the-framework)
 ## Modules
 * [Admin](https://github.com/Malbryn/MalFramework/wiki/%5BCategory%5D-Admin)
 * [AI](https://github.com/Malbryn/MalFramework/wiki/%5BCategory%5D-AI)
