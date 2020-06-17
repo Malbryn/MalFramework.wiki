@@ -1,3 +1,3 @@
 ### Welcome to the MalFramework wiki!
 
-WiP
+_This Wiki is currently work in progress._
