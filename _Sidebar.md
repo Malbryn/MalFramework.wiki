@@ -3,4 +3,5 @@
 ## Modules
 ## Code snippets
 * [CBA settings presets](https://github.com/Malbryn/MalFramework/wiki/CBA-settings-presets)
+* [Disable mine detector side panel](https://github.com/Malbryn/MalFramework/wiki/Disable-mine-detector-side-panel)
 * [Restore original rank icons](https://github.com/Malbryn/MalFramework/wiki/Restore-original-rank-icons)
