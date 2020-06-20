@@ -39,3 +39,18 @@ _(See the comment next to each module to tell what game mode is supported by the
 * `serverViewDistance` - This will set the server's view distance which is equal to the AI's view distance.
 * `timeAcceleration` - Time acceleration settings which can be between 0.1 and 120.
 * `skillSet` - AI sub-skills for every AI present at mission start and spawned later in the mission.
+
+# 3. More customisation
+* As you might have noticed, there are other folders in the `config` folder that can be customised. These don't have to be configured at this point of the mission building and you can come back to these settings later.
+
+#### Briefing
+* This folder contains two briefing files, one for the BLUFOR side and one for the REDFOR side. This is because it was optimised for TvT mission which supports these two sides only. In Coop missions, you can still use the GREENFOR as the player side, in this case the BLUFOR briefing is going to be default one.
+* You don't have to stick to this briefing format, this is only a template.
+
+#### Debriefing
+* This file contains all of the possible endings which can be customised, obviously. Also you can add custom ones but do NOT remove the ones already defined.
+* There are two sections in this file, the first half is the Coop endings, the second half is the TvT endings.
+
+Example settings:<br/>
+![](https://i.imgur.com/H3yglGf.jpg)
+![](https://i.imgur.com/29iRkTZ.jpg)
