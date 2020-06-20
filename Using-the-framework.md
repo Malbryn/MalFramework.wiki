@@ -82,7 +82,8 @@ _(See the comment next to each module to tell what game mode is supported by the
 ## Multiplayer
 * You have to change two things: first is the 'Summary' of the mission. This should be the same as the `overviewText` in `mission_framework\config\description.hpp`.
 * The second thing you have to change is the Respawn settings. Change it from 'Disabled' to 'Respawn on Custom Position'.<br/>
-_(Note: you have to change this even if the mission has no respawns.)_
+_(Note 1: you have to change this even if the mission has no respawns.)_<br/>
+_(Note 2: for more information about how to set up a respawn position, check out the tooltip in-game.)_
 * Don't change anything else.
 
 ![](https://i.imgur.com/4tc5UA1.jpg)
@@ -92,3 +93,17 @@ _(Note: you have to change this even if the mission has no respawns.)_
 * For more information [check out this link](https://community.bistudio.com/wiki/Arma_3_Dynamic_Simulation).
 
 # 5. Setting up the player slots
+* Place down the player units and set up each of them.
+* Make sure you place down the default faction of each side (NATO, CSAT, AAF). This way you can prevent any config issues that could be caused by poorly configured modded units.
+* Here's a cheat sheet of the basic settings for a player unit. Check out the Modules/Player section of the Wiki to see how the init functions work.
+
+![](https://i.imgur.com/YISeUYp.jpg)
+![](https://i.imgur.com/okumQJW.jpg)
+
+* The next picture shows the basic Group settings.
+* Make sure to set the callsign, this will be visible in side chat, in DUI and the BFT will show this value too.
+* You can also set the Behavior to `Safe`, this way the players will start with their weapons lowered.
+
+![](https://i.imgur.com/sPNDybn.jpg)
+
+At this point you are ready to start building the mission and customise the rest of the modules (gear script etc.)...
