@@ -50,7 +50,45 @@ _(See the comment next to each module to tell what game mode is supported by the
 #### Debriefing
 * This file contains all of the possible endings which can be customised, obviously. Also you can add custom ones but do NOT remove the ones already defined.
 * There are two sections in this file, the first half is the Coop endings, the second half is the TvT endings.
+* Example settings:
 
-Example settings:<br/>
 ![](https://i.imgur.com/H3yglGf.jpg)
 ![](https://i.imgur.com/29iRkTZ.jpg)
+
+#### Gear
+* Similarly to the Briefing module, the Gear module has two sides too.
+* In Coop missions where the players are on the GREENFOR side use the BLUFOR gear script.
+* For more information check out the Gear module Wiki page.
+
+#### Img
+* This folder contains the loading screen image, by default it's a placeholder image.
+* Use an image with a 2:1 ratio to fit it perfectly.
+
+#### Intel
+* In this folder you'll find the configuration of the mission intel.
+* Check out the Intel module Wiki for more information.
+
+# 4. Editor attributes
+* Most of the settings are already set in the framework, however there are some options that can't be set in the framework. You'll have to set these in the editor. These can be found under the 'Attributes' tab in the editor.
+
+## General
+* First, you need to check in this section is the 'Independends Allegiance' option, if the mission features the GREENFOR side.
+* Secondly, make sure the 'Binarize the Scenario File' box is NOT selected.
+* You don't have to change anything else.
+
+## Environment
+* Set the date and weather of the mission.
+
+## Multiplayer
+* You have to change two things: first is the 'Summary' of the mission. This should be the same as the `overviewText` in `mission_framework\config\description.hpp`.
+* The second thing you have to change is the Respawn settings. Change it from 'Disabled' to 'Respawn on Custom Position'.<br/>
+_(Note: you have to change this even if the mission has no respawns.)_
+* Don't change anything else.
+
+![](https://i.imgur.com/4tc5UA1.jpg)
+
+## Performance
+* I highly recommend using Dynamic Simulation in Coop missions. It allows you to disable the AI that are outside of the players view distance.
+* For more information [check out this link](https://community.bistudio.com/wiki/Arma_3_Dynamic_Simulation).
+
+# 5. Setting up the player slots
