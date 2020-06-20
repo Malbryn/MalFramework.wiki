@@ -20,8 +20,8 @@ _(In the framework the logged-in admin and the mission maker are referenced as t
 
 ## config.cfg
 * Once you finished editing the description file, open `config.cfg` in `mission_framework\config`. This file configures all the modules that you can use in the framework.
-* This file has two sections, the first one is called the `MISSION PARAMETERS`. These settings have to be given values and are active all the time. The second part is the `OPTIONAL MODULES` which are not compiled and activated unless you switch them on.
-* The optional modules are documented separately (see the side bar 'Modules' section), so the next section is going to explain the Mission parameters.
+* This file has two sections, the first one is called `MISSION PARAMETERS`. These settings have to be given values and are active all the time. The second part is the `OPTIONAL MODULES` which are not compiled and activated unless you switch them on.
+* The optional modules are documented separately (see the side bar 'Modules' section), so the following section is going to explain the Mission parameters.
 
 #### Mission parameters
 * `isTvT` - True if the mission is a TvT mission, false if it's a Coop mission. This is needed because some module will be turnt off automatically depending on the mission type.<br/>
