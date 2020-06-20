@@ -26,17 +26,17 @@ _(In the framework the logged-in admin and the mission maker are referenced as t
 #### Mission parameters
 * `isTvT` - True if the mission is a TvT mission, false if it's a Coop mission. This is needed because some module will be turnt off automatically depending on the mission type.<br/>
 _(See the comment next to each module to tell what game mode is supported by the module.)_
-* `moduleTimeLimit` - Mission time limit. If the mission is a Coop mission, then the mission will always be a fail. However, in TvT missions you can set a favoured side meaning that time is going to "be on their side" and the mission is going to be a success for that side.
+* `moduleTimeLimit` - Mission time limit. If the mission is a Coop mission, then the mission will always be a fail once the timer hits 0. However, in TvT missions you can set a favoured side meaning that time is going to "be on their side" and the mission will be a success for that side.
 * `modulePlayerCasualties` - Player casualties at any given time. In coop missions use the `playerCasLimit`, in TvTs set the value separately for each side.
 * `moduleCivilianCasualties` - Similar to the player casualty but for the civilian side. If any side kills too many civies and reach the limit, that side will lose the mission. Coop and TvT missions are both supported. (Note: the module will count the civilians that are present at mission start, therefore manually spawned civies later in the mission won't be tracked by the module.)
 * `moduleRespawnTickets` - This is a TvT module for missions where respawns are available. You can set respawn tickets for both sides; once a side runs out of tickets the mission will end. You can set respawn tickets for one side only by disabling it for the other side.
-* `moduleTaskLimit` - This is a Coop module that lets you set a minimum amount of successful tasks that need to be completed in order to complete the mission. This is useful when there's a "pool" of tasks and not every task has to be completed.
+* `moduleTaskLimit` - This is a Coop module that lets you set a minimum amount of successful tasks that the players have to complete in order to complete the mission. This is useful when there's a "pool" of tasks and not every task has to be completed.
 * `moduleExtraction` - Coop end condition which allows the players to extract from the AO. An extraction zone marker has to be set up by the mission maker. The given percent of the players have to inside the zone to end the mission, the outccome depends on the number of completed tasks.
 * `respawnTimer` - Respawn timer in seconds.
-* `respawnTickets` - This sets the individual respawn tickets and independant from the side respawn tickets (-1: tickets disabled, 0: respawns disabled).
+* `respawnTickets` - This sets the individual respawn tickets and independant from `moduleRespawnTickets` (-1: tickets disabled, 0: respawns disabled).
 * `removePlayerCorpses` - If the player's corpse should disappear when the player respawns
 * `playerViewDistance` - This sets the players' view distance. This can be overwritten for individual players later on (e.g. for pilots).
-* `serverViewDistance` - This will set the server's view distance which is equal to the AI's view distance.
+* `serverViewDistance` - This will set the server's view distance which will be the AI's view distance.
 * `timeAcceleration` - Time acceleration settings which can be between 0.1 and 120.
 * `skillSet` - AI sub-skills for every AI present at mission start and spawned later in the mission.
 
@@ -44,11 +44,11 @@ _(See the comment next to each module to tell what game mode is supported by the
 * As you might have noticed, there are other folders in the `config` folder that can be customised. These don't have to be configured at this point of the mission building and you can come back to these settings later.
 
 #### Briefing
-* This folder contains two briefing files, one for the BLUFOR side and one for the REDFOR side. This is because it was optimised for TvT mission which supports these two sides only. In Coop missions, you can still use the GREENFOR as the player side, in this case the BLUFOR briefing is going to be default one.
+* This folder contains two briefing files, one for the BLUFOR side and one for the REDFOR side. This is because the framework was optimised for TvT missions and they support these two sides only. In Coop missions, you can still use the GREENFOR side as the player side, in this case the BLUFOR briefing is going to be default one.
 * You don't have to stick to this briefing format, this is only a template.
 
 #### Debriefing
-* This file contains all of the possible endings which can be customised, obviously. Also you can add custom ones but do NOT remove the ones already defined.
+* This file contains all of the possible endings which can be customised, obviously. Also you can add custom ones but do NOT remove the ones already defined here.
 * There are two sections in this file, the first half is the Coop endings, the second half is the TvT endings.
 * Example settings:
 
@@ -69,7 +69,7 @@ _(See the comment next to each module to tell what game mode is supported by the
 * Check out the Intel module Wiki for more information.
 
 # 4. Editor attributes
-* Most of the settings are already set in the framework, however there are some options that can't be set in the framework. You'll have to set these in the editor. These can be found under the 'Attributes' tab in the editor.
+* Most of the settings are already set in the framework, however there are some options that can't be set outside of the editor. You'll have to set these in the editor. These can be found under the 'Attributes' tab in 3den.
 
 ## General
 * First, you need to check in this section is the 'Independends Allegiance' option, if the mission features the GREENFOR side.
@@ -89,7 +89,7 @@ _(Note 2: for more information about how to set up a respawn position, check out
 ![](https://i.imgur.com/4tc5UA1.jpg)
 
 ## Performance
-* I highly recommend using Dynamic Simulation in Coop missions. It allows you to disable the AI that are outside of the players view distance.
+* I highly recommend using Dynamic Simulation in Coop missions. It allows you to disable the simulation of the AI that are outside of the players view distance.
 * For more information [check out this link](https://community.bistudio.com/wiki/Arma_3_Dynamic_Simulation).
 
 # 5. Setting up the player slots
@@ -101,9 +101,9 @@ _(Note 2: for more information about how to set up a respawn position, check out
 ![](https://i.imgur.com/okumQJW.jpg)
 
 * The next picture shows the basic Group settings.
-* Make sure to set the callsign, this will be visible in side chat, in DUI and the BFT will show this value too.
+* Make sure you set the callsign, this will be visible in side chat, in DUI and the BFT will show this value too.
 * You can also set the Behavior to `Safe`, this way the players will start with their weapons lowered.
 
 ![](https://i.imgur.com/sPNDybn.jpg)
 
-At this point you are ready to start building the mission and customise the rest of the modules (gear script etc.)...
+At this point you are ready to start building the mission and customise the rest of the modules (e.g. the gear script).
