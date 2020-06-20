@@ -1,1 +1,41 @@
-Soon...
+# 1. Setting up the framework
+* Open the 3den Editor and select your map.
+* Save the empty scenario under MPMissions. Use the following mission name format: `COXX_Operation_Name` (Coop mission) or `TVTXX_Operation_Name` (TvT mission) where `XX` is the maximum number of players.
+* Make sure the "Binarize the Scenario File" box is NOT selected.
+* Open your file explorer and find your mission file in `%UserProfile%\Documents\Arma 3 - Other Profiles\your_profile_name\mpmissions` and paste the framework files in there.
+
+![](https://i.imgur.com/8c6P7os.jpg)
+
+# 2. Customising the framework
+* To configure the framework, go to `mission_framework\config` folder. You'll find everything that can be configured here.
+
+## description.hpp
+* First of all, open the `description.hpp` file. This file is used to set the overall mission attributes or to define global entites that will be available for other scripts. Make sure you set your Steam UID in the second line, this way you'll have access to the admin and debug tools during the mission.<br/>
+_(In the framework the logged-in admin and the mission maker are referenced as the Game Masters, they have access to the CBA settings, debug console and the admin menu during the mission.)_
+
+```sqf
+// The UID of the mission maker (to access the admin menu and debug console during the mission)
+#define UID "76561198066551781"  // Malbryn's UID
+```
+
+## config.cfg
+* Once you finished editing the description file, open `config.cfg` in `mission_framework\config`. This file configures all the modules that you can use in the framework.
+* This file has two sections, the first one is called the `MISSION PARAMETERS`. These settings have to be given values and are active all the time. The second part is the `OPTIONAL MODULES` which are not compiled and activated unless you switch them on.
+* The optional modules are documented separately (see the side bar 'Modules' section), so the next section is going to explain the Mission parameters.
+
+#### Mission parameters
+* `isTvT` - True if the mission is a TvT mission, false if it's a Coop mission. This is needed because some module will be turnt off automatically depending on the mission type.<br/>
+_(See the comment next to each module to tell what game mode is supported by the module.)_
+* `moduleTimeLimit` - Mission time limit. If the mission is a Coop mission, then the mission will always be a fail. However, in TvT missions you can set a favoured side meaning that time is going to "be on their side" and the mission is going to be a success for that side.
+* `modulePlayerCasualties` - Player casualties at any given time. In coop missions use the `playerCasLimit`, in TvTs set the value separately for each side.
+* `moduleCivilianCasualties` - Similar to the player casualty but for the civilian side. If any side kills too many civies and reach the limit, that side will lose the mission. Coop and TvT missions are both supported. (Note: the module will count the civilians that are present at mission start, therefore manually spawned civies later in the mission won't be tracked by the module.)
+* `moduleRespawnTickets` - This is a TvT module for missions where respawns are available. You can set respawn tickets for both sides; once a side runs out of tickets the mission will end. You can set respawn tickets for one side only by disabling it for the other side.
+* `moduleTaskLimit` - This is a Coop module that lets you set a minimum amount of successful tasks that need to be completed in order to complete the mission. This is useful when there's a "pool" of tasks and not every task has to be completed.
+* `moduleExtraction` - Coop end condition which allows the players to extract from the AO. An extraction zone marker has to be set up by the mission maker. The given percent of the players have to inside the zone to end the mission, the outccome depends on the number of completed tasks.
+* `respawnTimer` - Respawn timer in seconds.
+* `respawnTickets` - This sets the individual respawn tickets and independant from the side respawn tickets (-1: tickets disabled, 0: respawns disabled).
+* `removePlayerCorpses` - If the player's corpse should disappear when the player respawns
+* `playerViewDistance` - This sets the players' view distance. This can be overwritten for individual players later on (e.g. for pilots).
+* `serverViewDistance` - This will set the server's view distance which is equal to the AI's view distance.
+* `timeAcceleration` - Time acceleration settings which can be between 0.1 and 120.
+* `skillSet` - AI sub-skills for every AI present at mission start and spawned later in the mission.
