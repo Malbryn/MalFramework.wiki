@@ -7,7 +7,7 @@
 ![](https://i.imgur.com/8c6P7os.jpg)
 
 # 2. Customising the framework
-* To configure the framework, go to `mission_framework\config` folder. You'll find everything that can be configured here.
+To configure the framework, go to `mission_framework\config` folder. You'll find everything that can be configured here.
 
 ## description.hpp
 * First of all, open the `description.hpp` file. This file is used to set the overall mission attributes or to define global entites that will be available for other scripts. Make sure you set your Steam UID in the second line, this way you'll have access to the admin and debug tools during the mission.<br/>
@@ -41,7 +41,7 @@ _(See the comment next to each module to tell what game mode is supported by the
 * `skillSet` - AI sub-skills for every AI present at mission start and spawned later in the mission.
 
 # 3. More customisation
-* As you might have noticed, there are other folders in the `config` folder that can be customised. These don't have to be configured at this point of the mission building and you can come back to these settings later.
+As you might have noticed, there are other folders in the `config` folder that can be customised. These don't have to be configured at this point of the mission building and you can come back to these settings later.
 
 #### Briefing
 * This folder contains two briefing files, one for the BLUFOR side and one for the REDFOR side. This is because the framework was optimised for TvT missions and they support these two sides only. In Coop missions, you can still use the GREENFOR side as the player side, in this case the BLUFOR briefing is going to be default one.
@@ -69,7 +69,7 @@ _(See the comment next to each module to tell what game mode is supported by the
 * Check out the Intel module Wiki for more information.
 
 # 4. Editor attributes
-* Most of the settings are already set in the framework, however there are some options that can't be set outside of the editor. You'll have to set these in the editor. These can be found under the 'Attributes' tab in 3den.
+Most of the settings are already set in the framework, however there are some options that can't be set outside of the editor. You'll have to set these in the editor. These can be found under the 'Attributes' tab in 3den.
 
 ## General
 * First, you need to check in this section is the 'Independends Allegiance' option, if the mission features the GREENFOR side.
