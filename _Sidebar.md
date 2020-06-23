@@ -16,4 +16,3 @@
 * [CBA settings presets](https://github.com/Malbryn/MalFramework/wiki/%5BSnippet%5D-CBA-settings-presets)
 * [Disable mine detector side panel](https://github.com/Malbryn/MalFramework/wiki/%5BSnippet%5D-Disable-mine-detector-side-panel)
 * [Paper map only in TAO folding map mod](https://github.com/Malbryn/MalFramework/wiki/%5BSnippet%5D-Paper-map-only-in-TAO-folding-map-mod)
-* [Restore original rank icons](https://github.com/Malbryn/MalFramework/wiki/%5BSnippet%5D-Restore-original-rank-icons)
