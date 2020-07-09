@@ -11,6 +11,9 @@ _Last update: July 09, 2020_
 <br/>
 
 ## 2. Standard FK
+
+_This preset is based on the FK settings with some exceptions (e.g. ACE BFT is turned on)._
+
 ### Configured:
 * ACE
 * TFAR
