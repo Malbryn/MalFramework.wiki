@@ -6,7 +6,7 @@
 * TFAR
 
 #### Link: [cba_settings.sqf](https://gist.githubusercontent.com/Malbryn/75c99b5194e8778a201a9587949acc35/raw/b43dcbd91e5cb14c20d1fc8c90a4e6db050f0e80/cba_settings_basic.sqf)
-_Last update: April 28, 2020_
+_Last update: July 09, 2020_
 
 <br/>
 
@@ -25,7 +25,7 @@ _Last update: April 28, 2020_
 * VCOM (optional)
 
 #### Link: [cba_settings.sqf](https://gist.githubusercontent.com/Malbryn/75c99b5194e8778a201a9587949acc35/raw/b43dcbd91e5cb14c20d1fc8c90a4e6db050f0e80/cba_settings_fk.sqf)
-_Last update: April 28, 2020_
+_Last update: July 09, 2020_
 
 <br/>
 
@@ -42,4 +42,4 @@ _Last update: April 28, 2020_
 * VCOM SETTINGS
 
 #### Link: [cba_settings.sqf](https://gist.githubusercontent.com/Malbryn/75c99b5194e8778a201a9587949acc35/raw/b43dcbd91e5cb14c20d1fc8c90a4e6db050f0e80/cba_settings_ww2.sqf)
-_Last update: April 28, 2020_
+_Last update: July 09, 2020_
