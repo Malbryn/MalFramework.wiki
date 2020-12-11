@@ -5,6 +5,6 @@
 ## Modules
 
 ## Code snippets
-* [CBA settings presets](https://github.com/Malbryn/MalFramework/wiki/%5BSnippet%5D-CBA-settings-presets)
-* [Disable mine detector side panel](https://github.com/Malbryn/MalFramework/wiki/%5BSnippet%5D-Disable-mine-detector-side-panel)
-* [Paper map only in TAO folding map mod](https://github.com/Malbryn/MalFramework/wiki/%5BSnippet%5D-Paper-map-only-in-TAO-folding-map-mod)
+* [CBA settings presets](https://github.com/Malbryn/MalFramework/wiki/CBA-settings-presets)
+* [Disable mine detector side panel](https://github.com/Malbryn/MalFramework/wiki/Disable-mine-detector-side-panel)
+* [Paper map only in TAO folding map mod](https://github.com/Malbryn/MalFramework/wiki/Paper-map-only-in-TAO-folding-map-mod)
