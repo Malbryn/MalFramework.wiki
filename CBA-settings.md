@@ -1,4 +1,4 @@
-## Presets
+## Preset files
 
 ### 1. FK settings
 
@@ -13,6 +13,19 @@ _Last update: 2020-12-11_
 ## Custom settings
 
 _Here you can find some custom settings for different mods._
+
+### ACRE 2
+```
+// ACRE2
+force force acre_sys_core_fullDuplex = true;
+force force acre_sys_core_ignoreAntennaDirection = true;
+force force acre_sys_core_interference = true;
+force force acre_sys_core_revealToAI = 1;
+force force acre_sys_core_terrainLoss = 1;
+force force acre_sys_core_ts3ChannelName = "TaskForceRadio";
+force force acre_sys_core_ts3ChannelPassword = "123";
+force force acre_sys_signal_signalModel = 2;
+```
 
 ### Advanced Urban Rappelling
 ```
