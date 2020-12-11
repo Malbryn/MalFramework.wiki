@@ -1,7 +1,5 @@
 ### Welcome to the MalFramework wiki!
 
-_This Wiki is currently work in progress._
-
 ## Introduction
 * [Using the framework](https://github.com/Malbryn/MalFramework/wiki/Using-the-framework)
 
