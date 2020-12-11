@@ -37,6 +37,43 @@ force force AUR_ADVANCED_RAPPELING_ROPES_HANDLING = 0;
 force force AUR_ADVANCED_RAPPELING_VELOCITY = 1;
 ```
 
+### ASR AI3
+```
+// ASR AI3
+force force asr_ai3_control_onteamswitchleader = true;
+force force asr_ai3_danger_AD_INSIDE = 50;
+force force asr_ai3_danger_AD_OUTSIDE = 300;
+force force asr_ai3_danger_ADVANCED_COVER = true;
+force force asr_ai3_danger_ATTACK_TIMER = 30;
+force force asr_ai3_danger_AUTO_ATTACK_WITHIN = 150;
+force force asr_ai3_danger_COUNTER_ATTACK = false;
+force force asr_ai3_danger_debug_findcover = false;
+force force asr_ai3_danger_debug_reveal = false;
+force force asr_ai3_danger_getinweapons = 0.33;
+force force asr_ai3_danger_MAX_DIST_TO_COVER = 50;
+force force asr_ai3_danger_NO_COVER_FOR_DANGER_WITHIN = 50;
+force force asr_ai3_danger_radiorange = 0;
+force force asr_ai3_danger_rrdelaymin = 5;
+force force asr_ai3_danger_rrdelayplus = 10;
+force force asr_ai3_danger_seekcover = true;
+force force asr_ai3_danger_usebuildings = 0.8;
+force force asr_ai3_hitreactions_fallDown = true;
+force force asr_ai3_hitreactions_STAY_IN_VEH = true;
+force force asr_ai3_incognito_incodbg = false;
+force force asr_ai3_incognito_incodiff = 0;
+force force asr_ai3_incognito_incohint = false;
+force force asr_ai3_main_factionskip_str = "['LOP_AFR_Civ','LOP_CHR_Civ','LOP_TAK_Civ']";
+force force asr_ai3_rearming_debug_rearm = false;
+force force asr_ai3_rearming_rearm = 100;
+force force asr_ai3_rearming_rearm_fak = 1;
+force force asr_ai3_rearming_rearm_mags = 1;
+force force asr_ai3_skills_debug_setcamo = false;
+force force asr_ai3_skills_debug_setskill = false;
+force force asr_ai3_skills_packNVG = true;
+force force asr_ai3_skills_setskills = true;
+force force asr_ai3_skills_teamsuperai = true;
+```
+
 ### DUI - Squad Radar
 ```
 // DUI - Squad Radar - Indicators
