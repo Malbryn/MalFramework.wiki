@@ -4,9 +4,9 @@
 
 _This preset is based on the FK settings with some exceptions (e.g. ACE BFT is turned on)._
 
-**Link:** [cba_settings.sqf](https://gist.githubusercontent.com/Malbryn/75c99b5194e8778a201a9587949acc35/raw/5585ceaead01a45faf908ee5e7dc9f0ac309d5e4/cba_settings_fk.sqf)
+**Link:** [cba_settings.sqf](https://gist.githubusercontent.com/Malbryn/75c99b5194e8778a201a9587949acc35/raw/0ebd82ecb880b2ed1c27e4b70fb2f5646c4156bc/cba_settings_fk.sqf)
 <br/>
-_Last update: 2021-02-28_
+_Last update: 2021-03-25_
 
 <br/>
 
