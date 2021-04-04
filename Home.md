@@ -1,4 +1,4 @@
-### Welcome to the MalFramework wiki!
+### Welcome to the MalFramework wiki! [WiP]
 
 ## Introduction
 * [Using the framework](https://github.com/Malbryn/MalFramework/wiki/Using-the-framework)
