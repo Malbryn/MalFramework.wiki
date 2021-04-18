@@ -1,7 +1,7 @@
 ### Welcome to the MalFramework wiki! [WiP]
 
 ## Introduction
-* [Using the framework](https://github.com/Malbryn/MalFramework/wiki/Using-the-framework)
+* [Using the framework](https://github.com/Malbryn/MalFramework/wiki/Using-the-framework) -> Outdated
 
 ## Modules
 
