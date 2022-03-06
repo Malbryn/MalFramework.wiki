@@ -4,7 +4,7 @@
 
 _This preset is based on the FK settings with some exceptions._
 
-**Link:** [cba_settings.sqf](https://gist.githubusercontent.com/Malbryn/75c99b5194e8778a201a9587949acc35/raw/0ebd82ecb880b2ed1c27e4b70fb2f5646c4156bc/cba_settings_fk.sqf)
+**Link:** [cba_settings.sqf](https://gist.githubusercontent.com/Malbryn/75c99b5194e8778a201a9587949acc35/raw/c53de00002aeabaf8a09e8af2deeb1ae7281b126/mf_cba_fk_settings)
 <br/>
 _Last update: 2021-03-25_
 
