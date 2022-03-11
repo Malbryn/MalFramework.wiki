@@ -6,7 +6,7 @@ First of all, you need to set up a mission folder where you store your mission f
 
 > __Note__: It is advised that you use some sort of naming convention to keep your missions organised. Here's one for example: `CO16_Operation_Name.Altis`, where `CO` means Cooperative mission (you can use `TVT` for team-vs-team missions), `16` is the available player slots and `Operation_Name` is the name of the mission. Don't use space in the mission file, use underscore instead.
 
-Once the folder is created, head over to the Github repository and download the latest release of the framework: [link](https://github.com/Malbryn/MalFramework/releases/latest). Unzip the file and put it in the mission folder.
+Once the folder is created, head over to the Github repository and download the latest release of the framework: [link](https://github.com/Malbryn/MalFramework/releases/latest). Unzip the file and put it in the mission folder, so you should have something like this:
 
 ![mission folder](https://i.imgur.com/v3b98xc.png)
 
