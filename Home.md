@@ -3,8 +3,5 @@
 ## Introduction
 * [Using the framework](https://github.com/Malbryn/MalFramework/wiki/Using-the-framework) -> Outdated
 
-## Modules
-
 ## Code snippets
 * [CBA settings presets](https://github.com/Malbryn/MalFramework/wiki/CBA-settings)
-* [Disable mine detector side panel](https://github.com/Malbryn/MalFramework/wiki/Disable-mine-detector-side-panel)
