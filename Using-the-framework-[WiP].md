@@ -15,14 +15,16 @@ Once the folder is created, head over to the Github repository and download the 
 You don't really need to change things in the root of the mission file, except for the CBA settings but we'll cover that later. Here's a graph of the `mission_framework` folder to understand the structure better:
 ```
 mission_framework
-   ├───config              - Contains the mission configs
-   │   ├───briefing        - Contains the briefing for each side
-   │   ├───debriefing      - Contains the possible endings of the mission
-   │   ├───gear            - Contains the gear of each side
-   │   ├───img             - Contains any images added to the mission (contains the loading screen by default)
-   │   └───intel           - Contains the intel configs
+   ├───config                - Contains the mission configs
+   │   ├───briefing          - Contains the briefing for each side
+   │   ├───debriefing        - Contains the possible endings of the mission
+   │   ├───gear              - Contains the gear of each side
+   │   ├───img               - Contains any images added to the mission (contains the loading screen by default)
+   │   ├───intel             - Contains the intel configs
+   │   ├───config.cfg        - Configuration of the framework and its modules
+   │   └───description.hpp   - Arma mission config
    │
-   ├───core                - Contains the scripts
+   ├───core                  - Contains the modules
    │   └─── ...
 ```
 
