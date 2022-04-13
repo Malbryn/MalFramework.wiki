@@ -22,8 +22,8 @@ mission_framework
    │   ├───gear              - Contains the gear of each side
    │   ├───img               - Contains any image added to the mission (contains the loading screen by default)
    │   ├───intel             - Contains the intel configs
-   │   ├───config.cfg        - Configuration of the framework and its modules
-   │   └───description.hpp   - Arma mission config
+   │   ├───config.cfg        - Configuration file of the framework and its modules
+   │   └───description.hpp   - Arma mission config file
    │
    ├───core                  - Contains the modules
    │   └─── ...
@@ -34,6 +34,18 @@ Everything you need to change is in the `config` folder.
 If you need more information about a module and its usage, then you'll find information in the README located in each module in `core`.
 
 ## 3. Configuring the essential modules
+Now that the mission folder is set-up, it's time to configure the basic settings in the `config` folder.
+
+### description.hpp
+This file contains some of the more commonly used attributes of `description.ext` which can be located in the mission root.
+
+First of all, you need to put down your [Steam UID](https://steamid.xyz/) where it's defined. The reason why it's required is because how the admin module is set-up. The framework will recognise you as the creator of the mission based on the Steam UID and you will have access to the admin functions during the mission, in case some debugging is needed. The logged-in admin on the server will also have access to these tools.
+
+The next thing you can define here is the usage of [VCOM AI](https://forums.bohemia.net/forums/topic/216611-release-vcom-ai-3-dangerous-ai/) which is built into the framework. If you don't want to use it, then simply comment out the line.
+
+The rest of the attributes should be covered [here](https://community.bistudio.com/wiki/Description.ext) in detail.
+
+### config.cfg
 
 
 ## 4. Configuring the optional modules
