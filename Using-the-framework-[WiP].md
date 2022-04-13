@@ -10,8 +10,7 @@ Once the folder is created, head over to the Github repository and download the 
 
 ![mission folder](https://i.imgur.com/v3b98xc.png)
 
-
-## 2. Folder structure
+### Folder structure
 You don't really need to change things in the root of the mission file, except for the CBA settings but we'll cover that later. Here's a graph of the `mission_framework` folder to understand the structure better:
 
 ```
@@ -33,7 +32,8 @@ Everything you need to change is in the `config` folder.
 
 If you need more information about a module and its usage, then you'll find information in the README located in each module in `core`.
 
-## 3. Configuring the essential modules
+
+## 2. Configuring the essential modules
 Now that the mission folder is set-up, it's time to configure the basic settings in the `config` folder.
 
 ### `description.hpp`
@@ -60,4 +60,5 @@ The optional modules and their configuration are covered in the README file of e
  - **ACE spectator:** By default the framework uses the ACE spectator but if you prefer the vanilla one, set this to false.
  - **AI skills:** This skillset defines the global AI skill for every AI unit (both already spawned AI at mission init and units spawned later on during the mission).
 
-## 4. Setting up player slots
+
+## 3. Setting up player slots
