@@ -60,4 +60,4 @@ The optional modules and their configuration are covered in the README file of e
  - **ACE spectator:** By default the framework uses the ACE spectator but if you prefer the vanilla one, set this to false.
  - **AI skills:** This skillset defines the global AI skill for every AI unit (both already spawned AI at mission init and units spawned later on during the mission).
 
-## 4. Configuring the optional modules
+## 4. Setting up player slots
