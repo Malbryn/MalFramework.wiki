@@ -43,10 +43,21 @@ First of all, you need to put down your [Steam UID](https://steamid.xyz/) where 
 
 The next thing you can define here is the usage of [VCOM AI](https://forums.bohemia.net/forums/topic/216611-release-vcom-ai-3-dangerous-ai/) which is built into the framework. If you don't want to use it, then simply comment out the line.
 
-The rest of the attributes should be covered [here](https://community.bistudio.com/wiki/Description.ext) in detail.
+The rest of the attributes should be covered [here](https://community.bistudio.com/wiki/Description.ext) in details.
 
 
 ### `config.cfg`
-This contains the configuration of the framework, it has two parts: the first one is the essential parameters that need to be configured in every mission, the second half is the optional modules that you can enable/disable according to your needs.
+This contains the configuration of the framework, it has two parts: the first one is the essential mission parameters that need to be configured in every mission, the second half is the optional modules that you can enable/disable according to your needs.
+
+The optional modules and their configuration are covered in the README file of each module located in the `mission_framework\core` folder, so let's take a look at the MISSION PARAMETERS section now.
+
+ - **Debug mode:** Enabled by default, while it's enabled it'll show `DEBUG` messages in the in-game chat which can help with the development of the mission. Don't forget to disable this before deploying the mission. `INFO`, `WARNING` and `ERROR` messages will show even if this setting is disabled.
+ - **TvT:** Enable this setting if you are making team vs. team mission where there are players on two sides. Some modules won't work in TvT mission, some only work in TvT missions, the comments next to each module tells you which game mode they are compatible with.
+ - **End conditions:** There are multiple end condition that you can use in your mission which are covered [here.](https://github.com/Malbryn/MalFramework/blob/master/mission_framework/core/end_conditions/README.md)
+ - **Respawn:** You can enable/disable the respawn of players. By default the players respawn individually which means after they die, they have to wait for the respawn timer to hit 0. However, you can enable wave respawns: `AUTO` means that every X seconds the dead players will respawn, `MANUAL` means dead players will have to wait until a leadership element (e.g. platoon leader) calls for reinforcements. You can also assign individual respawns tickets which further limits the player by setting a limit on how many times they can die.
+ - **View distance:** You can set global view distance for each player and the AI (server view distance). Later on, when you set up the player slots, you'll be able to assign custom view distances to different units (e.g. pilots require higher view distance), we'll cover that later.
+ - **Time acceleration:** Set how fast the time will go during the mission.
+ - **ACE spectator:** By default the framework uses the ACE spectator but if you prefer the vanilla one, set this to false.
+ - **AI skills:** This skillset defines the global AI skill for every AI unit (both already spawned AI at mission init and units spawned later on during the mission).
 
 ## 4. Configuring the optional modules
