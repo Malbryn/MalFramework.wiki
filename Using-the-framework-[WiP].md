@@ -36,7 +36,7 @@ If you need more information about a module and its usage, then you'll find info
 ## 3. Configuring the essential modules
 Now that the mission folder is set-up, it's time to configure the basic settings in the `config` folder.
 
-### description.hpp
+### `description.hpp`
 This file contains some of the more commonly used attributes of `description.ext` which can be located in the mission root.
 
 First of all, you need to put down your [Steam UID](https://steamid.xyz/) where it's defined. The reason why it's required is because how the admin module is set-up. The framework will recognise you as the creator of the mission based on the Steam UID and you will have access to the admin functions during the mission, in case some debugging is needed. The logged-in admin on the server will also have access to these tools.
@@ -45,7 +45,8 @@ The next thing you can define here is the usage of [VCOM AI](https://forums.bohe
 
 The rest of the attributes should be covered [here](https://community.bistudio.com/wiki/Description.ext) in detail.
 
-### config.cfg
 
+### `config.cfg`
+This contains the configuration of the framework, it has two parts: the first one is the essential parameters that need to be configured in every mission, the second half is the optional modules that you can enable/disable according to your needs.
 
 ## 4. Configuring the optional modules
