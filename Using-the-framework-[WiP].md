@@ -1,5 +1,6 @@
 ## Introduction
 In this short guide you'll learn how to set up the framework and initialise the basic functions.
+> __Note:__ It is advised that you use a more advanced text/code editor to edit the files. Some recommendations: [Notepad++](https://notepad-plus-plus.org/downloads/), [Atom](https://atom.io/) or [Visual Studio Code](https://code.visualstudio.com/download). SQF syntax packages are available to these editors which can help you a lot.
 
 ## 1. Setting up the mission folder
 First of all, you need to set up a mission folder where you store your mission file along with its scripts and other assets. Open the 3den Editor in Arma and select the map you want to use for the mission. Press CTRL+S to save the empty mission which will create the mission folder for you in the following folder: `\Users\YOUR_USER\Documents\Arma 3 - Other Profiles\YOUR_PROFILE\mpmissions\`.
