@@ -196,3 +196,9 @@ Paste the loadout in the gear config (`mission_framework\config\gear\`) accordin
 </details>
 
 You can split up your exported gear with line breaks so it's easier to read (and to use randomisation) but it's not necessary.
+
+### At this point the basics are configured and you can start working on the mission itself. Remember, if you need more information about the modules, then check out `README` of the module folder. You can find the modules [here](https://github.com/Malbryn/MalFramework/tree/master/mission_framework/core).
+
+
+## 5. Notes
+-
