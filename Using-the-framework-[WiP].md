@@ -124,7 +124,7 @@ The garbage collector is configured by the framework so no need to set it here.
 
 
 ## 4. Setting up player slots
-Now that the basics are configured the next step is to add the player units and configure them. It is recommended that you use vanilla units for the player slots because some modded units might not be configured properly.
+Now that the basics are configured the next step is to add the player units and configure them. It is recommended that you use vanilla units (NATO, CSAT etc.) for the player slots because some modded units might not be configured properly.
 
 Remember that the order in which you place down the units is going to be the order in the slotting screen. However, if you are using 3den Enhanced mod, it can rearrange the order.
 
@@ -185,7 +185,7 @@ Paste the loadout in the gear config (`mission_framework\config\gear\`) accordin
   // Facewear
   "G_Balaclava_TI_G_tna_F",
 
-  // Binos
+  // Binoculars
   ["Rangefinder","","","",[],[],""],
 
   // Linked items
@@ -195,4 +195,4 @@ Paste the loadout in the gear config (`mission_framework\config\gear\`) accordin
 
 </details>
 
-You can split up your exported gear with line breaks so it's easier to read (and use randomisation) but it's not necessary.
+You can split up your exported gear with line breaks so it's easier to read (and to use randomisation) but it's not necessary.
