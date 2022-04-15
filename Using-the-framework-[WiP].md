@@ -199,7 +199,7 @@ You can split up your exported gear with line breaks so it's easier to read (and
 
 ***
 
-### At this point the basics are configured and you can start working on the mission itself. Remember, if you need more information about the modules, then check out `README` of the module folder. You can find the modules [here](https://github.com/Malbryn/MalFramework/tree/master/mission_framework/core).
+**At this point the basics are configured and you can start working on the mission itself. Remember, if you need more information about the modules, then check out the `README` in the module folder. You can find the modules [here](https://github.com/Malbryn/MalFramework/tree/master/mission_framework/core).**
 
 
 ## 5. Notes
