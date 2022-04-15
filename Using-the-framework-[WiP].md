@@ -203,3 +203,4 @@ You can split up your exported gear with line breaks so it's easier to read (and
 
 
 ## 5. Notes
+ - **CBA settings:** The framework comes with a default CBA settings file that you can find in the root of the mission folder. However, it covers only a coupe of basic mods (e.g. ACE, TFAR etc.), so you need to include any additional mods here. If you are making a mission for FK using the regular modset, then you can find the current settings (without the whitelist) [here](https://github.com/Malbryn/MalFramework/wiki/CBA-settings). Simply overwrite the basic settings with it and you should be set.
