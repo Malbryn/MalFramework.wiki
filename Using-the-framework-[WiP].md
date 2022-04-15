@@ -58,7 +58,7 @@ The optional modules and their configuration are covered in the README file of e
  - **TvT:** Enable this setting if you are making team vs. team mission where there are players on two sides. Some modules won't work in TvT mission, some only work in TvT missions, the comments next to each module tells you which game mode they are compatible with.
  - **End conditions:** There are multiple end condition that you can use in your mission which are covered [here.](https://github.com/Malbryn/MalFramework/blob/master/mission_framework/core/end_conditions/README.md)
  - **Respawn:** You can enable/disable the respawn of players. By default the players respawn individually which means after they die, they have to wait for the respawn timer to hit 0. However, you can enable wave respawns: `AUTO` means that every X seconds the dead players will respawn, `MANUAL` means dead players will have to wait until a leadership element (e.g. platoon leader) calls for reinforcements. You can also assign individual respawns tickets which further limits the player by setting a limit on how many times they can die.
- - **View distance:** You can set global view distance for each player and the AI (server view distance). Later on, when you set up the player slots, you'll be able to assign custom view distances to different units (e.g. pilots require higher view distance), we'll cover that later.
+ - **View distance:** You can set global view distance for each player and the AI (server view distance). Later on, when you set up the player slots, you'll be able to assign custom view distances to different units (e.g. pilots usually require higher view distance), we'll cover that later.
  - **Time acceleration:** Set how fast the time will go during the mission.
  - **ACE spectator:** By default the framework uses the ACE spectator but if you prefer the vanilla one, set this to false.
  - **AI skills:** This skillset defines the global AI skill for every AI unit (both already spawned AI at mission init and units spawned later on during the mission).
@@ -128,18 +128,71 @@ Now that the basics are configured the next step is to add the player units and 
 
 Remember that the order in which you place down the units is going to be the order in the slotting screen. However, if you are using 3den Enhanced mod, it can rearrange the order.
 
+### Group
 Once you are done with the unit layout, it is time to configure the slots. First of all, set the group name by clicking the group icon (blue rectangle or red square above the squad leader).
 
 ![group settings](https://i.imgur.com/wZ6ZJrY.jpg)
 
+### Unit
 After that's done, you need to configure the individual player slots like shown below.
 
 ![unit settings](https://i.imgur.com/LRPTim5.jpg)
 
 1. **Init:** This where you need to place the player init script of the framework. Find more information about the parameters [here](https://github.com/Malbryn/MalFramework/blob/master/mission_framework/core/player/README.md).
 > __Note:__ Parameters that are marked as "Optional" can be left out, this way the default value will be used. However, you have to keep the correct order of parameters (e.g. the second parameter is always the unit's role in the gearscript).
+> __Note:__ The second parameter is always required and it is the key to the unit's loadout in the gear script. It should be a short abbreviation of the role like: `SL` for squad leaders or `AR` for autoriflemen etc.
 2. **Playable:** This checkbox controls if the unit is a player unit.
-3. **Role description:** The name of the unit's role on the slotting screen. Use the following format if the unit is the leader of the group: `ROLE_NAME@GROUP_NAME`, for example `Squad Leader@ALPHA`. No need to set the GROUP_NAME for each unit in the group, only for the group leader. This way the group name shows up properly in the slotting screen [https://i.imgur.com/okumQJW.jpg](like this.)
+3. **Role description:** The name of the unit's role on the slotting screen. Use the following format if the unit is the leader of the group: `ROLE_NAME@GROUP_NAME`, for example `Squad Leader@ALPHA`. No need to set the GROUP_NAME for each unit in the group, only for the group leader. This way the group name shows up properly in the slotting screen [like this](https://i.imgur.com/okumQJW.jpg).
 4. **Rank:** Optionally you can set the rank of the unit.
 
 This is the basic set up of a unit, no need to set anything else.
+
+### Gear
+As the next step, you need to customise the player gear. It is done via the gear script so everything you set in the editor is redundant as the gear script will overwrite the default gear.
+
+Save the mission and go back to the Main Menu where select the ACE Arsenal option.
+
+Create a loadout for the roles you have in the mission (remember the init script in the player units). Export them one-by-one by clicking the **Export** button in the Arsenal. The current gear will be copied to your clipboard.
+
+Paste the loadout in the gear config (`mission_framework\config\gear\`) according to the example in there. The array that you exported won't be formatted so it can be a bit difficult to read but it has the following format:
+
+<details>
+  <summary>Expand</summary>
+
+```
+[
+  // Primary weapon
+  ["arifle_SPAR_01_blk_ERCO_Pointer_F","","acc_pointer_IR","optic_ERCO_blk_F",["30Rnd_556x45_Stanag_red",30],[],""],
+
+  // Launcher
+  [],
+
+  // Secondary weapon
+  ["hgun_P07_khk_Snds_F","muzzle_snds_L","","",["16Rnd_9x21_Mag",17],[],""],
+
+  // Uniform
+  ["U_B_CTRG_Soldier_F",[["FirstAidKit",1],["30Rnd_556x45_Stanag_Tracer_Red",2,30],["30Rnd_556x45_Stanag_red",1,30],["SmokeShell",1,1]]],
+
+  // Vest
+  ["V_TacVest_oli",[["30Rnd_556x45_Stanag_red",2,30],["16Rnd_9x21_Mag",2,17],["MiniGrenade",2,1],["SmokeShellGreen",1,1],["SmokeShellBlue",1,1],["SmokeShellOrange",1,1],["Chemlight_green",2,1]]],
+
+  // Backpack
+  ["B_RadioBag_01_tropic_F"],
+
+  // Helmet
+  "H_HelmetB_TI_tna_F",
+
+  // Facewear
+  "G_Balaclava_TI_G_tna_F",
+
+  // Binos
+  ["Rangefinder","","","",[],[],""],
+
+  // Linked items
+  ["ItemMap","ItemGPS","ItemRadio","ItemCompass","ItemWatch","NVGogglesB_grn_F"]
+]
+```
+
+</details>
+
+You can split up your exported gear with line breaks so it's easier to read (and use randomisation) but it's not necessary.
