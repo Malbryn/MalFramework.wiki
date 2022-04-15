@@ -2,6 +2,8 @@
 In this short guide you'll learn how to set up the framework and initialise the basic functions.
 > __Note:__ It is advised that you use a more advanced text/code editor to edit the files. Some recommendations: [Notepad++](https://notepad-plus-plus.org/downloads/), [Atom](https://atom.io/) or [Visual Studio Code](https://code.visualstudio.com/download). SQF syntax packages are available to these editors which can help you a lot.
 
+> __Note:__ 3den Enhanced is an awesome tool that is recommended for mission editing. You can find it on the [Steam workshop](https://steamcommunity.com/workshop/filedetails/?id=623475643).
+
 ## 1. Setting up the mission folder
 First of all, you need to set up a mission folder where you store your mission file along with its scripts and other assets. Open the 3den Editor in Arma and select the map you want to use for the mission. Press CTRL+S to save the empty mission which will create the mission folder for you in the following folder: `\Users\YOUR_USER\Documents\Arma 3 - Other Profiles\YOUR_PROFILE\mpmissions\`.
 
@@ -82,5 +84,48 @@ Example config and how it shows up in the game:
 ![](https://i.imgur.com/29iRkTZ.jpg)
 
 
-## 3. Setting up player slots
+## 3. Setting the editor attributes
+Most of the settings are already set in the framework, however there are some options that can't be set outside of the editor. You'll have to set these in the editor. These can be found under the **Attributes** tab in 3den.
 
+### General
+First thing you need to check in this section is the 'Independends Allegiance' option. If the mission features the GREENFOR side, then set the relation accordingly.
+
+> __Note:__ If the players are on the GREENFOR side in a Coop mission, then you have to use the REDFOR settings in the framework (Briefing module, Gear script etc.).
+
+> __Note:__ The framework has some limitation in TvT missions at the moment where it can handle BLUFOR and REDFOR sides only. So if you are making a TvT mission, then don't add players to the GREENFOR side.
+
+Secondly, make sure the 'Binarize the Scenario File' box is NOT selected.
+
+You don't have to change anything else.
+
+### Environment
+You can set the date, the weather and the weather forecast for the mission.
+
+### Multiplayer
+You have to change two things here:
+
+First is the **Summary** of the mission. This should be the same as the `overviewText` in `mission_framework\config\description.hpp`. This way the description in the mission selection screen will match with the one on the slotting screen.
+
+The second thing you have to change is the **Respawn** settings. Change it from 'Disabled' to 'Respawn on Custom Position'.
+> __Note:__ You have to change this even if the mission has no respawns.
+
+> __Note:__ For more information about how to set up a respawn position, check out the tooltip in-game.
+
+Don't change anything else.
+
+![](https://i.imgur.com/4tc5UA1.jpg)
+
+## Performance
+I highly recommend using Dynamic Simulation in your mission. It allows you to disable the simulation of the AI that are outside of the players view distance massively improving the performance.
+
+For more information [check out this link](https://community.bistudio.com/wiki/Arma_3_Dynamic_Simulation).
+
+The garbage collector is configured by the framework so no need to set it here.
+
+
+## 4. Setting up player slots
+Now that the basics are configured the next step is to add the player units and configure them. It is recommended that you use vanilla units for the player slots because some DLC units might not be configured properly.
+
+Remember that the order in which you place down the units is going to be the order in the slotting screen. However, if you are using 3den Enhanced mod, it can rearrange the order.
+
+Once you are done with the unit layout, it is time to configure the slots.
