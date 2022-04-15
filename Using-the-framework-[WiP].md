@@ -2,7 +2,7 @@
 In this short guide you'll learn how to set up the framework and initialise the basic functions.
 
 ## 1. Setting up the mission folder
-First of all, you need to set up a mission folder where you store your mission file along with its scripts and other assets. Open the 3den Editor in Arma and select the map you want to use for the mission. Press CTRL+S to save the empty mission which will create the mission folder for you in the following folder: `\Users\YOUR_USER\Documents\Arma 3 - Other Profiles\YOUR_PROFILE\mpmissions`.
+First of all, you need to set up a mission folder where you store your mission file along with its scripts and other assets. Open the 3den Editor in Arma and select the map you want to use for the mission. Press CTRL+S to save the empty mission which will create the mission folder for you in the following folder: `\Users\YOUR_USER\Documents\Arma 3 - Other Profiles\YOUR_PROFILE\mpmissions\`.
 
 > __Note__: It is advised that you use some sort of naming convention to keep your missions organised. Here's one for example: `CO16_Operation_Name.Altis`, where `CO` means Cooperative mission (you can use `TVT` for team-vs-team missions), `16` is the available player slots and `Operation_Name` is the name of the mission. Don't use space in the mission file, use underscore instead.
 
@@ -49,7 +49,7 @@ The rest of the attributes should be covered [here](https://community.bistudio.c
 ### `config.cfg`
 This contains the configuration of the framework, it has two parts: the first one is the essential mission parameters that need to be configured in every mission, the second half is the optional modules that you can enable/disable according to your needs.
 
-The optional modules and their configuration are covered in the README file of each module located in the `mission_framework\core` folder, so let's take a look at the MISSION PARAMETERS section now.
+The optional modules and their configuration are covered in the README file of each module located in the `mission_framework\core\` folder, so let's take a look at the MISSION PARAMETERS section now.
 
  - **Debug mode:** Enabled by default, while it's enabled it'll show `DEBUG` messages in the in-game chat which can help with the development of the mission. Don't forget to disable this before deploying the mission. `INFO`, `WARNING` and `ERROR` messages will show even if this setting is disabled.
  - **TvT:** Enable this setting if you are making team vs. team mission where there are players on two sides. Some modules won't work in TvT mission, some only work in TvT missions, the comments next to each module tells you which game mode they are compatible with.
