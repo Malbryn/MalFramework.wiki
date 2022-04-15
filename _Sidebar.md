@@ -1,5 +1,5 @@
 ![MalFramework Logo](https://i.imgur.com/Lq5Do49.png)
-## Guide links
+## Setup Guide - Table of Contents
 [0. Introduction](https://github.com/Malbryn/MalFramework/wiki/Setup-guide#introduction)
 
 [1. Setting up the mission folder](https://github.com/Malbryn/MalFramework/wiki/Setup-guide#1-setting-up-the-mission-folder)
