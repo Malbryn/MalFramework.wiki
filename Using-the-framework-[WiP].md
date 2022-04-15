@@ -115,7 +115,7 @@ Don't change anything else.
 
 ![](https://i.imgur.com/4tc5UA1.jpg)
 
-## Performance
+### Performance
 I highly recommend using Dynamic Simulation in your mission. It allows you to disable the simulation of the AI that are outside of the players view distance massively improving the performance.
 
 For more information [check out this link](https://community.bistudio.com/wiki/Arma_3_Dynamic_Simulation).
@@ -124,8 +124,22 @@ The garbage collector is configured by the framework so no need to set it here.
 
 
 ## 4. Setting up player slots
-Now that the basics are configured the next step is to add the player units and configure them. It is recommended that you use vanilla units for the player slots because some DLC units might not be configured properly.
+Now that the basics are configured the next step is to add the player units and configure them. It is recommended that you use vanilla units for the player slots because some modded units might not be configured properly.
 
 Remember that the order in which you place down the units is going to be the order in the slotting screen. However, if you are using 3den Enhanced mod, it can rearrange the order.
 
-Once you are done with the unit layout, it is time to configure the slots.
+Once you are done with the unit layout, it is time to configure the slots. First of all, set the group name by clicking the group icon (blue rectangle or red square above the squad leader).
+
+![group settings](https://i.imgur.com/wZ6ZJrY.jpg)
+
+After that's done, you need to configure the individual player slots like shown below.
+
+![unit settings](https://i.imgur.com/LRPTim5.jpg)
+
+1. **Init:** This where you need to place the player init script of the framework. Find more information about the parameters [here](https://github.com/Malbryn/MalFramework/blob/master/mission_framework/core/player/README.md).
+> __Note:__ Parameters that are marked as "Optional" can be left out, this way the default value will be used. However, you have to keep the correct order of parameters (e.g. the second parameter is always the unit's role in the gearscript).
+2. **Playable:** This checkbox controls if the unit is a player unit.
+3. **Role description:** The name of the unit's role on the slotting screen. Use the following format if the unit is the leader of the group: `ROLE_NAME@GROUP_NAME`, for example `Squad Leader@ALPHA`. No need to set the GROUP_NAME for each unit in the group, only for the group leader. This way the group name shows up properly in the slotting screen [https://i.imgur.com/okumQJW.jpg](like this.)
+4. **Rank:** Optionally you can set the rank of the unit.
+
+This is the basic set up of a unit, no need to set anything else.
