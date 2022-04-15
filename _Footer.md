@@ -1,0 +1,1 @@
+[Latest release](https://github.com/Malbryn/MalFramework/releases/latest)
