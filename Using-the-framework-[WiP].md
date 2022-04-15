@@ -61,4 +61,25 @@ The optional modules and their configuration are covered in the README file of e
  - **AI skills:** This skillset defines the global AI skill for every AI unit (both already spawned AI at mission init and units spawned later on during the mission).
 
 
+### `CfgDebriefing.hpp`
+This file is located in `mission_framework\debriefing\` folder and it holds all the possible mission endings for the mission. There four sections by default:
+
+|**Section**       |**Description**                                    |
+|------------------|---------------------------------------------------|
+|Coop endings      |Mission endings in cooperative mission type        |
+|TvT endings       |Mission endings in team vs. team mission type      |
+|Game master ending|Ending for when the admin ends the mission manually|
+|Custom ending(s)  |Custom endings added by the mission maker          |
+
+As your next step you should customise the endings that you wish to use in the mission. The default endings are linked to the endings defined in `config.cfg`.
+
+> __Note__: Do not remove any of the default endings as it can break parts of the framework.
+
+Example config and how it shows up in the game:
+
+![](https://i.imgur.com/H3yglGf.jpg)
+![](https://i.imgur.com/29iRkTZ.jpg)
+
+
 ## 3. Setting up player slots
+
